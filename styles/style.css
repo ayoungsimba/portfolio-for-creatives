@@ -1347,8 +1347,96 @@ a.nav-link-primary:hover {
   margin: 0 auto;
 }
 
+body.error-page {
+  --color-text-primary: #39ff14;
+  --color-text-secondary: #39ff14;
+  --h1-color: #39ff14;
+  --h2-color: #39ff14;
+  --h3-color: #39ff14;
+  --h4-color: #39ff14;
+  --h5-color: #39ff14;
+  --h6-color: #39ff14;
+  --color-accent-primary: #39ff14;
+  --color-link: #39ff14;
+  --color-link-hover: #39ff14;
+  --color-link-visited: #39ff14;
+  --color-bg: #000000;
+  --color-bg-footer: #000000;
+  color: #39ff14;
+  background: #000000;
+  font-family: "Courier New", monospace;
+}
+
+.terminal-box {
+  width: min(100%, 40rem);
+  border: 1px solid #39ff14;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.terminal-cursor {
+  animation: cursor-blink 1s steps(2, start) infinite;
+}
+
+@keyframes cursor-blink {
+  to {
+    visibility: hidden;
+  }
+}
+
+.error-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem;
+  border-top: 1px solid #39ff14;
+}
+
 .error-page-animation {
   width: 25rem;
+}
+
+.mesh-grid {
+  width: min(100%, 40rem);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 0 auto 2rem;
+}
+
+.mesh-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  aspect-ratio: 1;
+  padding: 0.5rem;
+  border: 1px solid #39ff14;
+  color: #39ff14;
+}
+
+.mesh-missing {
+  background: #39ff14;
+  color: #000000;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.mesh-cell:hover:not(.mesh-missing) {
+  background: #39ff14;
+  color: #000000;
+}
+
+@media (max-width: 600px) {
+  .mesh-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .error-footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
 }
 
 /*
