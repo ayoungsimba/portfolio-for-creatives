@@ -1218,6 +1218,10 @@ a.nav-link-primary:hover {
   width: 30%;
 }
 
+.finno-flow-gif {
+  width: 50%;
+}
+
 /* Project details section */
 .project-details {
   width: 100%;
