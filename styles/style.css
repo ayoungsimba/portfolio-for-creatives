@@ -999,6 +999,10 @@ a.nav-link-primary:hover {
   grid-row: 2 / 3; /* Text spans the second row */
 }
 
+.about-page .about-grid-text h2 {
+  color: #f0482b;
+}
+
 /* 
 
 ███████  ██████   ██████  ████████ ███████ ██████  
@@ -1223,7 +1227,8 @@ a.nav-link-primary:hover {
   width: 50%;
 }
 
-.cura-home-video {
+.cura-home-video,
+.cura-section-gif {
   width: 44.444%;
   height: auto;
 }
