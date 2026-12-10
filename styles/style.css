@@ -563,6 +563,10 @@ sup {
   margin-inline: auto; /* Horizontally centers the text in its container */
 }
 
+.home-name {
+  color: var(--color-accent-primary);
+}
+
 /* Large project title — appears on individual project pages */
 .project-title {
   font-size: 3.625rem;
