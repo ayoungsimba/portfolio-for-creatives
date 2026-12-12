@@ -1219,6 +1219,79 @@ a.nav-link-primary:hover {
   margin-bottom: 1rem;
 }
 
+.bingus-slideshow {
+  position: relative;
+  display: block;
+}
+
+.bingus-slideshow img {
+  display: block;
+  width: 100%;
+}
+
+.bingus-slideshow .bingus-slide-second {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  animation: bingus-slideshow 4s steps(1, end) infinite;
+}
+
+.bingus-slideshow .bingus-loading-slide-two,
+.bingus-slideshow .bingus-loading-slide-three {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+
+.bingus-slideshow .bingus-loading-slide-two {
+  animation: bingus-loading-slide-two 6s steps(1, end) infinite;
+}
+
+.bingus-slideshow .bingus-loading-slide-three {
+  animation: bingus-loading-slide-three 6s steps(1, end) infinite;
+}
+
+@keyframes bingus-slideshow {
+  0%,
+  49.99% {
+    opacity: 0;
+  }
+
+  50%,
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes bingus-loading-slide-two {
+  0%,
+  33.32%,
+  66.66%,
+  100% {
+    opacity: 0;
+  }
+
+  33.33%,
+  66.65% {
+    opacity: 1;
+  }
+}
+
+@keyframes bingus-loading-slide-three {
+  0%,
+  66.66%,
+  100% {
+    opacity: 0;
+  }
+
+  66.67%,
+  99.99% {
+    opacity: 1;
+  }
+}
+
 .project-hero-thumbnail img {
   width: 40%;
 }
